@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:20:53+09:00",
+  "updatedAt": "2026-12-01T22:23:04+09:00",
   "mode": "live",
   "count": 70,
   "errors": [],
@@ -315,7 +315,36 @@
           "priceManwon": null
         }
       ],
-      "nearbyTrades": [],
+      "nearbyTrades": [
+        {
+          "aptName": "힐스테이트송도더스카이",
+          "dong": "송도동",
+          "area": "120.2763",
+          "floor": "9",
+          "priceManwon": 178000
+        },
+        {
+          "aptName": "송도더샵그린워크3차(18-1블럭)",
+          "dong": "송도동",
+          "area": "99.6",
+          "floor": "17",
+          "priceManwon": 94000
+        },
+        {
+          "aptName": "솔밭마을아파트",
+          "dong": "연수동",
+          "area": "49.56",
+          "floor": "2",
+          "priceManwon": 18800
+        },
+        {
+          "aptName": "더샵송도아크베이",
+          "dong": "송도동",
+          "area": "84.2",
+          "floor": "24",
+          "priceManwon": 117800
+        }
+      ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910291&pblancNo=2026910291",
       "summary": "무순위 · 공급 1세대"
     },
