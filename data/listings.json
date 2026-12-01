@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:13:07+09:00",
+  "updatedAt": "2026-12-01T22:18:34+09:00",
   "mode": "live",
   "count": 70,
   "errors": [],
@@ -1070,36 +1070,7 @@
           "priceManwon": null
         }
       ],
-      "nearbyTrades": [
-        {
-          "aptName": "광주센트럴푸르지오",
-          "dong": "쌍령동",
-          "area": "62.9836",
-          "floor": "5",
-          "priceManwon": 43500
-        },
-        {
-          "aptName": "태전경남아너스빌시그니처",
-          "dong": "장지동",
-          "area": "63.8483",
-          "floor": "2",
-          "priceManwon": 50100
-        },
-        {
-          "aptName": "동보",
-          "dong": "탄벌동",
-          "area": "84.91",
-          "floor": "13",
-          "priceManwon": 31000
-        },
-        {
-          "aptName": "힐스테이트태전2차에듀포레C11BL",
-          "dong": "태전동",
-          "area": "72.86",
-          "floor": "5",
-          "priceManwon": 56000
-        }
-      ],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910298&pblancNo=2026910298",
       "summary": "무순위 · 공급 4세대"
     },
