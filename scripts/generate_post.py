@@ -28,7 +28,7 @@ DATA_FILE = ROOT_DIR / "data" / "listings.json"
 POSTS_DIR = ROOT_DIR / "posts"
 LATEST_POST_FILE = ROOT_DIR / "data" / "latest_post.json"
 
-GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
 
 
 def format_manwon(manwon: int | None) -> str:
@@ -462,7 +462,7 @@ def call_gemini(api_key: str, prompt: str) -> str:
     req = urllib.request.Request(
         f"{GEMINI_URL}?key={api_key}",
         data=payload,
-        headers={"Content-Type": "application/json"},
+        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=50) as resp:
