@@ -289,7 +289,7 @@ function bindEvents() {
   els.copyNaverBtn.addEventListener("click", () => {
     const cur = getCurrentPostObj();
     if (!cur) return;
-    copyRichHtmlWithFeedback(cur.naverHtml, cur.naverText, els.copyNaverBtn, "서식 복사 완료! 에디터에 붙여넣으세요");
+    copyRichHtmlWithFeedback(cur.naverCopyHtml || cur.naverHtml, cur.naverText, els.copyNaverBtn, "서식 복사 완료! 에디터에 붙여넣으세요");
   });
 
   els.copyMdBtn.addEventListener("click", () => {

@@ -334,8 +334,24 @@ def inline_md_to_html(text: str) -> str:
     return escaped
 
 
-def markdown_to_naver_html(md: str) -> str:
-    """네이버 스마트에디터(SE ONE)에 붙여넣었을 때 표·소제목·인용구가 깨지지 않는 인라인 스타일 HTML 생성."""
+def format_table_as_blocks(headers: list[str], rows: list[list[str]]) -> list[str]:
+    """네이버 스마트에디터가 <table> 붙여넣기를 차단할 때 내용이 누락되지 않도록 깔끔한 리스트 블록으로 변환."""
+    blocks: list[str] = []
+    if len(headers) == 2:
+        for r in rows:
+            k = r[0] if len(r) > 0 else ""
+            v = r[1] if len(r) > 1 else ""
+            blocks.append(f"• **{k}** : {v}")
+    else:
+        for r in rows:
+            pairs = [f"{headers[idx]} {r[idx]}" for idx in range(min(len(headers), len(r))) if idx > 0]
+            lead = r[0] if r else "-"
+            blocks.append(f"• **{lead}** — " + " / ".join(pairs))
+    return blocks
+
+
+def markdown_to_naver_html(md: str, for_copy: bool = False) -> str:
+    """네이버 스마트에디터(SE ONE) 호환 HTML 생성. for_copy=True면 <table> 대신 깨지지 않는 리스트 카드로 변환."""
     lines = md.splitlines()
     out: list[str] = [
         '<div style="font-family:\'Pretendard\',\'Malgun Gothic\',sans-serif;font-size:16px;line-height:1.8;color:#222;">'
@@ -357,7 +373,7 @@ def markdown_to_naver_html(md: str) -> str:
             continue
 
         # 마크다운 표 파싱
-        if line.strip().startswith("|") and i + 1 < n and re.match(r"^\|\s*:?-+ alignment?", lines[i + 1].strip()) is None:
+        if line.strip().startswith("|"):
             if i + 1 < n and set(lines[i + 1].strip().replace("|", "").replace(":", "").replace("-", "").strip()) == set():
                 headers = [c.strip() for c in line.strip().strip("|").split("|")]
                 i += 2
@@ -365,24 +381,30 @@ def markdown_to_naver_html(md: str) -> str:
                 while i < n and lines[i].strip().startswith("|"):
                     rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
                     i += 1
-                out.append(
-                    '<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:14.5px;border:1px solid #d1d5db;">'
-                )
-                out.append("<thead><tr>")
-                for h in headers:
+                if for_copy:
+                    out.append('<div style="margin:14px 0;padding:12px 14px;background:#f8fafc;border-left:3px solid #2563eb;">')
+                    for blk in format_table_as_blocks(headers, rows):
+                        out.append(f'<p style="margin:0 0 6px;">{inline_md_to_html(blk)}</p>')
+                    out.append("</div>")
+                else:
                     out.append(
-                        f'<th style="background:#f3f4f6;border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:700;color:#111827;">{inline_md_to_html(h)}</th>'
+                        '<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:14.5px;border:1px solid #d1d5db;">'
                     )
-                out.append("</tr></thead><tbody>")
-                for r_idx, r in enumerate(rows):
-                    bg = "#ffffff" if r_idx % 2 == 0 else "#f9fafb"
-                    out.append("<tr>")
-                    for c in r:
+                    out.append("<thead><tr>")
+                    for h in headers:
                         out.append(
-                            f'<td style="background:{bg};border:1px solid #e5e7eb;padding:10px 12px;color:#1f2937;">{inline_md_to_html(c)}</td>'
+                            f'<th style="background:#f3f4f6;border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:700;color:#111827;">{inline_md_to_html(h)}</th>'
                         )
-                    out.append("</tr>")
-                out.append("</tbody></table>")
+                    out.append("</tr></thead><tbody>")
+                    for r_idx, r in enumerate(rows):
+                        bg = "#ffffff" if r_idx % 2 == 0 else "#f9fafb"
+                        out.append("<tr>")
+                        for c in r:
+                            out.append(
+                                f'<td style="background:{bg};border:1px solid #e5e7eb;padding:10px 12px;color:#1f2937;">{inline_md_to_html(c)}</td>'
+                            )
+                        out.append("</tr>")
+                    out.append("</tbody></table>")
                 continue
 
         # 제목
@@ -422,7 +444,28 @@ def markdown_to_naver_html(md: str) -> str:
 
 
 def markdown_to_plain(md: str) -> str:
-    text = re.sub(r"^#{1,3}\s*", "", md, flags=re.MULTILINE)
+    """표 기호(|)를 제거하고 네이버 에디터 붙여넣기용 깔끔한 불릿 리스트로 변환."""
+    lines = md.splitlines()
+    out: list[str] = []
+    i = 0
+    n = len(lines)
+    while i < n:
+        line = lines[i].rstrip()
+        if line.strip().startswith("|") and i + 1 < n and set(lines[i + 1].strip().replace("|", "").replace(":", "").replace("-", "").strip()) == set():
+            headers = [c.strip() for c in line.strip().strip("|").split("|")]
+            i += 2
+            rows: list[list[str]] = []
+            while i < n and lines[i].strip().startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            for blk in format_table_as_blocks(headers, rows):
+                out.append(blk.replace("**", ""))
+            continue
+        out.append(line)
+        i += 1
+
+    text = "\n".join(out)
+    text = re.sub(r"^#{1,3}\s*", "", text, flags=re.MULTILINE)
     text = text.replace("**", "")
     text = re.sub(r"^>\s*", "💡 ", text, flags=re.MULTILINE)
     return text.strip()
@@ -540,14 +583,16 @@ def main() -> int:
                 "label": "대장 단지 심층 분석 (체류시간·상위노출 특화)",
                 "targetTitle": top_item.get("title"),
                 "markdown": deep_md,
-                "naverHtml": markdown_to_naver_html(deep_md),
+                "naverHtml": markdown_to_naver_html(deep_md, for_copy=False),
+                "naverCopyHtml": markdown_to_naver_html(deep_md, for_copy=True),
                 "naverText": markdown_to_plain(deep_md),
             },
             "roundup": {
                 "label": "오늘 전체 공고 비교 브리핑",
                 "targetTitle": f"오늘의 주요 공고 {len(featured)}건 비교",
                 "markdown": roundup_md,
-                "naverHtml": markdown_to_naver_html(roundup_md),
+                "naverHtml": markdown_to_naver_html(roundup_md, for_copy=False),
+                "naverCopyHtml": markdown_to_naver_html(roundup_md, for_copy=True),
                 "naverText": markdown_to_plain(roundup_md),
             },
         },
