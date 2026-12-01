@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>청약·임대 레이더 | 무순위(줍줍) &amp; LH 임대 공고 모음</title>
+  <meta name="description" content="청약홈 무순위/잔여세대(줍줍)와 LH 분양·임대 공고를 매일 자동 수집해 마감 임박순으로 한눈에 보여주는 대시보드입니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-badge">LIVE RADAR</span>
+          <h1>청약·임대 레이더</h1>
+        </div>
+        <p class="subtitle">청약홈 무순위(줍줍) &amp; LH 임대주택 공고를 매일 자동 정리합니다</p>
+      </div>
+      <div class="update-meta">
+        <span class="meta-label">마지막 업데이트</span>
+        <strong id="updated-at">-</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="mode-banner" class="mode-banner hidden" role="status">
+      <strong>샘플 데이터 모드</strong> — 현재 데모용 샘플 데이터가 표시되고 있습니다. 공공데이터포털 API 키를 연결하면 실시간 공고로 자동 전환됩니다.
+    </div>
+
+    <section class="kpi-grid" aria-label="공고 요약">
+      <article class="kpi-card">
+        <span class="kpi-label">전체 수집 공고</span>
+        <strong class="kpi-value" id="kpi-total">0</strong>
+      </article>
+      <article class="kpi-card accent-blue">
+        <span class="kpi-label">현재 접수중</span>
+        <strong class="kpi-value" id="kpi-open">0</strong>
+      </article>
+      <article class="kpi-card accent-red">
+        <span class="kpi-label">마감 임박 (D-3 이내)</span>
+        <strong class="kpi-value" id="kpi-urgent">0</strong>
+      </article>
+    </section>
+
+    <section class="controls" aria-label="필터 및 검색">
+      <div class="filter-row">
+        <div class="pill-group" id="category-filters" role="tablist" aria-label="유형 필터">
+          <button class="pill active" data-category="전체">전체</button>
+          <button class="pill" data-category="무순위">무순위(줍줍)</button>
+          <button class="pill" data-category="LH 임대">LH 임대</button>
+          <button class="pill" data-category="기타">임의공급·기타</button>
+        </div>
+
+        <div class="select-group">
+          <select id="region-filter" aria-label="지역 선택">
+            <option value="전체">전국 전체</option>
+            <option value="서울">서울</option>
+            <option value="경기">경기</option>
+            <option value="인천">인천</option>
+            <option value="부산">부산</option>
+            <option value="기타">기타 지역</option>
+          </select>
+
+          <select id="sort-select" aria-label="정렬 기준">
+            <option value="urgent">마감 임박순</option>
+            <option value="latest">최신 공고순</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <div class="search-box">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="단지명, 지역(예: 화성, 강동구, 행복주택)으로 검색..."
+            aria-label="공고 검색"
+          />
+        </div>
+        <label class="toggle-label">
+          <input type="checkbox" id="hide-closed" checked />
+          <span>마감 공고 숨기기</span>
+        </label>
+      </div>
+    </section>
+
+    <section id="listings-grid" class="listings-grid" aria-live="polite"></section>
+
+    <div id="empty-state" class="empty-state hidden">
+      <p>조건에 맞는 공고가 없습니다.</p>
+      <button id="reset-filters-btn" class="btn-secondary">필터 초기화</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>데이터 출처: 공공데이터포털 (한국부동산원 청약홈 API · LH 분양임대공고 API)</p>
+      <p class="disclaimer">※ 정확한 신청 자격과 일정은 반드시 원문 공고(청약홈·LH 청약플러스)에서 최종 확인하세요.</p>
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="닫기">&times;</button>
+      <div class="modal-badges" id="modal-badges"></div>
+      <h2 id="modal-title"></h2>
+      <p class="modal-location" id="modal-location"></p>
+      <dl class="modal-meta" id="modal-meta"></dl>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-actions">
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          원문 공고 보러가기 &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
