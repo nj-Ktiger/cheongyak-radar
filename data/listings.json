@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:18:34+09:00",
+  "updatedAt": "2026-12-01T22:20:53+09:00",
   "mode": "live",
   "count": 70,
   "errors": [],
@@ -315,36 +315,7 @@
           "priceManwon": null
         }
       ],
-      "nearbyTrades": [
-        {
-          "aptName": "힐스테이트송도더스카이",
-          "dong": "송도동",
-          "area": "120.2763",
-          "floor": "9",
-          "priceManwon": 178000
-        },
-        {
-          "aptName": "송도더샵그린워크3차(18-1블럭)",
-          "dong": "송도동",
-          "area": "99.6",
-          "floor": "17",
-          "priceManwon": 94000
-        },
-        {
-          "aptName": "솔밭마을아파트",
-          "dong": "연수동",
-          "area": "49.56",
-          "floor": "2",
-          "priceManwon": 18800
-        },
-        {
-          "aptName": "더샵송도아크베이",
-          "dong": "송도동",
-          "area": "84.2",
-          "floor": "24",
-          "priceManwon": 117800
-        }
-      ],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910291&pblancNo=2026910291",
       "summary": "무순위 · 공급 1세대"
     },
@@ -1070,7 +1041,36 @@
           "priceManwon": null
         }
       ],
-      "nearbyTrades": [],
+      "nearbyTrades": [
+        {
+          "aptName": "광주센트럴푸르지오",
+          "dong": "쌍령동",
+          "area": "62.9836",
+          "floor": "5",
+          "priceManwon": 43500
+        },
+        {
+          "aptName": "태전경남아너스빌시그니처",
+          "dong": "장지동",
+          "area": "63.8483",
+          "floor": "2",
+          "priceManwon": 50100
+        },
+        {
+          "aptName": "동보",
+          "dong": "탄벌동",
+          "area": "84.91",
+          "floor": "13",
+          "priceManwon": 31000
+        },
+        {
+          "aptName": "힐스테이트태전2차에듀포레C11BL",
+          "dong": "태전동",
+          "area": "72.86",
+          "floor": "5",
+          "priceManwon": 56000
+        }
+      ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910298&pblancNo=2026910298",
       "summary": "무순위 · 공급 4세대"
     },
@@ -2436,31 +2436,6 @@
       "summary": "영구임대 · 공고상태: 공고중"
     },
     {
-      "id": "lh-2015122300021140",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "임대상가(추첨)",
-      "title": "LH희망상가 일반형 선착순 수의계약 입점자 모집공고(전주반월2,완주삼례A-1,익산인화,군산내흥3)",
-      "region": "전북",
-      "location": "전북특별자치도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-01",
-      "startDate": "2026-12-01",
-      "endDate": "2027-03-31",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021140&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "summary": "임대상가(추첨) · 공고상태: 공고중"
-    },
-    {
       "id": "lh-2015122300021096",
       "source": "LH",
       "category": "LH 임대",
@@ -2483,6 +2458,31 @@
       "models": [],
       "nearbyTrades": [],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021096&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
+      "summary": "임대상가(추첨) · 공고상태: 공고중"
+    },
+    {
+      "id": "lh-2015122300021140",
+      "source": "LH",
+      "category": "LH 임대",
+      "subCategory": "임대상가(추첨)",
+      "title": "LH희망상가 일반형 선착순 수의계약 입점자 모집공고(전주반월2,완주삼례A-1,익산인화,군산내흥3)",
+      "region": "전북",
+      "location": "전북특별자치도",
+      "builder": "한국토지주택공사(LH)",
+      "announceDate": "2026-12-01",
+      "startDate": "2026-12-01",
+      "endDate": "2027-03-31",
+      "winnerDate": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "moveInYm": null,
+      "units": null,
+      "totalHouseholds": null,
+      "representativePriceManwon": null,
+      "supplyPrice": null,
+      "models": [],
+      "nearbyTrades": [],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021140&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "summary": "임대상가(추첨) · 공고상태: 공고중"
     },
     {
