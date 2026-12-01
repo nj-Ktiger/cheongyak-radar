@@ -28,7 +28,7 @@ DATA_FILE = ROOT_DIR / "data" / "listings.json"
 POSTS_DIR = ROOT_DIR / "posts"
 LATEST_POST_FILE = ROOT_DIR / "data" / "latest_post.json"
 
-GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
+GEMINI_MODELS = ("gemini-3.8-flash", "gemini-3.7-flash")
 
 
 def format_manwon(manwon: int | None) -> str:
@@ -453,25 +453,43 @@ def build_gemini_prompt(top_item: dict[str, Any], today_str: str) -> str:
 
 
 def call_gemini(api_key: str, prompt: str) -> str:
+    import time
+
     payload = json.dumps(
         {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.4, "maxOutputTokens": 6144},
         }
     ).encode("utf-8")
-    req = urllib.request.Request(
-        f"{GEMINI_URL}?key={api_key}",
-        data=payload,
-        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=50) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    candidates = data.get("candidates") or []
-    if not candidates:
-        raise RuntimeError(f"Gemini 응답 비어 있음: {data}")
-    parts = candidates[0].get("content", {}).get("parts", [])
-    return "\n".join(p.get("text", "") for p in parts).strip()
+
+    last_exc: Exception | None = None
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(
+                    url,
+                    data=payload,
+                    headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=50) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                candidates = data.get("candidates") or []
+                if not candidates:
+                    raise RuntimeError(f"Gemini 응답 비어 있음: {data}")
+                parts = candidates[0].get("content", {}).get("parts", [])
+                return "\n".join(p.get("text", "") for p in parts).strip()
+            except urllib.error.HTTPError as exc:
+                last_exc = exc
+                if exc.code in (429, 500, 502, 503, 504) and attempt == 0:
+                    time.sleep(3)
+                    continue
+                break
+            except Exception as exc:
+                last_exc = exc
+                break
+    raise RuntimeError(f"모든 Gemini 모델 호출 실패: {last_exc}")
 
 
 def main() -> int:
