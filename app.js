@@ -1,6 +1,7 @@
 const state = {
   listings: [],
   latestPost: null,
+  postType: "deepDive",
   category: "전체",
   region: "전체",
   sort: "urgent",
@@ -10,6 +11,7 @@ const state = {
 
 const els = {
   mainTabs: document.querySelectorAll(".main-tab"),
+  postModeBtns: document.querySelectorAll("[data-post-type]"),
   tabRadar: document.getElementById("tab-radar"),
   tabBriefing: document.getElementById("tab-briefing"),
   briefingMeta: document.getElementById("briefing-meta"),
@@ -276,15 +278,63 @@ function bindEvents() {
     });
   });
 
+  els.postModeBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.postType = btn.dataset.postType;
+      els.postModeBtns.forEach((b) => b.classList.toggle("active", b === btn));
+      renderBriefing();
+    });
+  });
+
   els.copyNaverBtn.addEventListener("click", () => {
-    if (!state.latestPost?.naverText) return;
-    copyTextWithFeedback(state.latestPost.naverText, els.copyNaverBtn, "복사 완료!");
+    const cur = getCurrentPostObj();
+    if (!cur) return;
+    copyRichHtmlWithFeedback(cur.naverHtml, cur.naverText, els.copyNaverBtn, "서식 복사 완료! 에디터에 붙여넣으세요");
   });
 
   els.copyMdBtn.addEventListener("click", () => {
-    if (!state.latestPost?.markdown) return;
-    copyTextWithFeedback(state.latestPost.markdown, els.copyMdBtn, "복사 완료!");
+    const cur = getCurrentPostObj();
+    if (!cur?.markdown) return;
+    copyTextWithFeedback(cur.markdown, els.copyMdBtn, "복사 완료!");
   });
+}
+
+function getCurrentPostObj() {
+  if (!state.latestPost) return null;
+  if (state.latestPost.posts) {
+    return state.latestPost.posts[state.postType] || state.latestPost.posts.deepDive;
+  }
+  return state.latestPost;
+}
+
+async function copyRichHtmlWithFeedback(htmlStr, plainStr, btn, doneLabel) {
+  const original = btn.textContent;
+  try {
+    if (window.ClipboardItem && navigator.clipboard?.write) {
+      const item = new ClipboardItem({
+        "text/html": new Blob([htmlStr], { type: "text/html" }),
+        "text/plain": new Blob([plainStr], { type: "text/plain" }),
+      });
+      await navigator.clipboard.write([item]);
+    } else {
+      const range = document.createRange();
+      range.selectNodeContents(els.briefingPreview);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      document.execCommand("copy");
+      sel.removeAllRanges();
+    }
+    btn.textContent = doneLabel;
+    setTimeout(() => {
+      btn.textContent = original;
+    }, 1800);
+  } catch {
+    btn.textContent = "복사 실패 (아래 본문 드래그 복사)";
+    setTimeout(() => {
+      btn.textContent = original;
+    }, 2000);
+  }
 }
 
 async function copyTextWithFeedback(text, btn, doneLabel) {
@@ -303,15 +353,25 @@ async function copyTextWithFeedback(text, btn, doneLabel) {
   }
 }
 
+function renderBriefing() {
+  const post = state.latestPost;
+  const cur = getCurrentPostObj();
+  if (!post || !cur) return;
+  const modeLabel = post.mode === "gemini" ? "Gemini AI 심층 작성" : "데이터 기반 심층 작성";
+  els.briefingMeta.textContent = `생성일: ${post.date || "-"} · 방식: ${modeLabel} · 대상: ${cur.targetTitle || "-"}`;
+  if (cur.naverHtml) {
+    els.briefingPreview.innerHTML = cur.naverHtml;
+  } else {
+    els.briefingPreview.textContent = cur.naverText || cur.markdown || "";
+  }
+}
+
 async function loadBriefing() {
   try {
     const res = await fetch("./data/latest_post.json", { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const post = await res.json();
-    state.latestPost = post;
-    const modeLabel = post.mode === "gemini" ? "Gemini AI 작성" : "데이터 자동 요약";
-    els.briefingMeta.textContent = `생성일: ${post.date || "-"} · 방식: ${modeLabel} · 분석 공고 ${post.featuredCount || 0}건`;
-    els.briefingPreview.textContent = post.naverText || post.markdown || "";
+    state.latestPost = await res.json();
+    renderBriefing();
   } catch {
     els.briefingPreview.textContent = "아직 생성된 브리핑 글이 없습니다.";
   }

@@ -588,17 +588,19 @@ select {
   background: #1d4ed8;
 }
 
-.briefing-preview {
-  white-space: pre-wrap;
-  word-break: break-word;
-  font-family: inherit;
-  font-size: 0.92rem;
-  line-height: 1.7;
-  background: var(--bg);
-  padding: 18px;
+.post-mode-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.briefing-html-preview {
+  background: #ffffff;
+  padding: 24px;
   border-radius: 10px;
   border: 1px solid var(--border);
   margin: 0;
-  max-height: 70vh;
+  max-height: 75vh;
   overflow-y: auto;
 }

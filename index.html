@@ -110,11 +110,17 @@
           <p class="briefing-meta" id="briefing-meta">생성일: -</p>
         </div>
         <div class="briefing-actions">
-          <button id="copy-naver-btn" class="btn-copy-primary">네이버 복붙용 복사</button>
+          <button id="copy-naver-btn" class="btn-copy-primary">네이버 서식 그대로 복사 (표·굵은글씨 유지)</button>
           <button id="copy-md-btn" class="btn-secondary">마크다운 복사</button>
         </div>
       </div>
-      <pre id="briefing-preview" class="briefing-preview">브리핑 글을 불러오는 중입니다...</pre>
+
+      <div class="post-mode-bar">
+        <button class="pill active" data-post-type="deepDive">① 대장 단지 심층 분석 (체류시간·상위노출 추천)</button>
+        <button class="pill" data-post-type="roundup">② 오늘 전체 공고 비교 브리핑</button>
+      </div>
+
+      <div id="briefing-preview" class="briefing-html-preview">브리핑 글을 불러오는 중입니다...</div>
     </section>
   </main>
 
