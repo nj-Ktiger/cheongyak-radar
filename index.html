@@ -27,9 +27,16 @@
   </header>
 
   <main class="container">
+    <nav class="main-tabs" aria-label="화면 전환">
+      <button class="main-tab active" data-tab="radar">공고 레이더</button>
+      <button class="main-tab" data-tab="briefing">오늘의 블로그 브리핑 (복사용)</button>
+    </nav>
+
     <div id="mode-banner" class="mode-banner hidden" role="status">
       <strong>샘플 데이터 모드</strong> — 현재 데모용 샘플 데이터가 표시되고 있습니다. 공공데이터포털 API 키를 연결하면 실시간 공고로 자동 전환됩니다.
     </div>
+
+    <div id="tab-radar">
 
     <section class="kpi-grid" aria-label="공고 요약">
       <article class="kpi-card">
@@ -94,6 +101,21 @@
       <p>조건에 맞는 공고가 없습니다.</p>
       <button id="reset-filters-btn" class="btn-secondary">필터 초기화</button>
     </div>
+    </div>
+
+    <section id="tab-briefing" class="briefing-section hidden" aria-label="오늘의 블로그 브리핑">
+      <div class="briefing-header">
+        <div>
+          <h2>오늘의 블로그 자동 브리핑</h2>
+          <p class="briefing-meta" id="briefing-meta">생성일: -</p>
+        </div>
+        <div class="briefing-actions">
+          <button id="copy-naver-btn" class="btn-copy-primary">네이버 복붙용 복사</button>
+          <button id="copy-md-btn" class="btn-secondary">마크다운 복사</button>
+        </div>
+      </div>
+      <pre id="briefing-preview" class="briefing-preview">브리핑 글을 불러오는 중입니다...</pre>
+    </section>
   </main>
 
   <footer class="footer">

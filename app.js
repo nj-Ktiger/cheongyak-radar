@@ -1,5 +1,6 @@
 const state = {
   listings: [],
+  latestPost: null,
   category: "전체",
   region: "전체",
   sort: "urgent",
@@ -8,6 +9,13 @@ const state = {
 };
 
 const els = {
+  mainTabs: document.querySelectorAll(".main-tab"),
+  tabRadar: document.getElementById("tab-radar"),
+  tabBriefing: document.getElementById("tab-briefing"),
+  briefingMeta: document.getElementById("briefing-meta"),
+  briefingPreview: document.getElementById("briefing-preview"),
+  copyNaverBtn: document.getElementById("copy-naver-btn"),
+  copyMdBtn: document.getElementById("copy-md-btn"),
   updatedAt: document.getElementById("updated-at"),
   modeBanner: document.getElementById("mode-banner"),
   kpiTotal: document.getElementById("kpi-total"),
@@ -175,10 +183,19 @@ function openModal(item) {
   `;
   els.modalTitle.textContent = item.title;
   els.modalLocation.textContent = `${item.region} · ${item.location || "-"}`;
+  const totalText = item.totalHouseholds ? `${item.totalHouseholds.toLocaleString()}세대` : "원문 공고 확인";
+  const priceText = item.supplyPrice || "원문 공고 확인";
+  const tradesText = (item.nearbyTrades && item.nearbyTrades.length > 0)
+    ? item.nearbyTrades.map((t) => `${t.aptName} (${t.area}㎡) ${(t.priceManwon / 10000).toFixed(2)}억`).join(", ")
+    : "-";
+
   els.modalMeta.innerHTML = `
     <dt>모집공고일</dt><dd>${escapeHtml(item.announceDate || "-")}</dd>
     <dt>접수기간</dt><dd>${escapeHtml(item.startDate || "-")} ~ ${escapeHtml(item.endDate || "-")}</dd>
-    <dt>공급규모</dt><dd>${item.units ? `${item.units.toLocaleString()}세대` : "원문 공고 확인"}</dd>
+    <dt>이번 공급</dt><dd>${item.units ? `${item.units.toLocaleString()}세대` : "원문 공고 확인"}</dd>
+    <dt>총 단지규모</dt><dd>${escapeHtml(totalText)}</dd>
+    <dt>분양가/조건</dt><dd>${escapeHtml(priceText)}</dd>
+    <dt>주변 실거래</dt><dd>${escapeHtml(tradesText)}</dd>
   `;
   els.modalSummary.textContent = item.summary || "";
   els.modalLink.href = item.url || "#";
@@ -249,10 +266,60 @@ function bindEvents() {
       closeModal();
     }
   });
+
+  els.mainTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const target = tab.dataset.tab;
+      els.mainTabs.forEach((t) => t.classList.toggle("active", t === tab));
+      els.tabRadar.classList.toggle("hidden", target !== "radar");
+      els.tabBriefing.classList.toggle("hidden", target !== "briefing");
+    });
+  });
+
+  els.copyNaverBtn.addEventListener("click", () => {
+    if (!state.latestPost?.naverText) return;
+    copyTextWithFeedback(state.latestPost.naverText, els.copyNaverBtn, "복사 완료!");
+  });
+
+  els.copyMdBtn.addEventListener("click", () => {
+    if (!state.latestPost?.markdown) return;
+    copyTextWithFeedback(state.latestPost.markdown, els.copyMdBtn, "복사 완료!");
+  });
+}
+
+async function copyTextWithFeedback(text, btn, doneLabel) {
+  const original = btn.textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+    btn.textContent = doneLabel;
+    setTimeout(() => {
+      btn.textContent = original;
+    }, 1500);
+  } catch {
+    btn.textContent = "복사 실패 (수동 선택)";
+    setTimeout(() => {
+      btn.textContent = original;
+    }, 1800);
+  }
+}
+
+async function loadBriefing() {
+  try {
+    const res = await fetch("./data/latest_post.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const post = await res.json();
+    state.latestPost = post;
+    const modeLabel = post.mode === "gemini" ? "Gemini AI 작성" : "데이터 자동 요약";
+    els.briefingMeta.textContent = `생성일: ${post.date || "-"} · 방식: ${modeLabel} · 분석 공고 ${post.featuredCount || 0}건`;
+    els.briefingPreview.textContent = post.naverText || post.markdown || "";
+  } catch {
+    els.briefingPreview.textContent = "아직 생성된 브리핑 글이 없습니다.";
+  }
 }
 
 async function init() {
   bindEvents();
+  loadBriefing();
   try {
     const res = await fetch("./data/listings.json", { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);

@@ -1,4 +1,4 @@
-name: Update Cheongyak & LH Listings
+name: Update Cheongyak & LH Listings + Daily Blog Post
 
 on:
   schedule:
@@ -21,20 +21,27 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch latest listings
+      - name: Fetch latest listings and nearby trades
         env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           REB_API_KEY: ${{ secrets.REB_API_KEY }}
           LH_API_KEY: ${{ secrets.LH_API_KEY }}
+          MOLIT_API_KEY: ${{ secrets.MOLIT_API_KEY }}
         run: python scripts/fetch_data.py
 
-      - name: Commit updated data
+      - name: Generate daily blog post
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/generate_post.py
+
+      - name: Commit updated data and post
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/listings.json
+          git add data/listings.json data/latest_post.json posts/
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update listings data"
+            git commit -m "chore: update listings and daily briefing post"
             git push
           fi
