@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:40:06+09:00",
+  "updatedAt": "2026-12-06T14:18:48+09:00",
   "mode": "live",
   "count": 70,
   "errors": [],
@@ -513,6 +513,13 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "송파파인타운4단지",
+          "dong": "장지동",
+          "area": "84.95",
+          "floor": "7",
+          "priceManwon": 185000
+        },
+        {
           "aptName": "올림픽카운티",
           "dong": "방이동",
           "area": "38.7",
@@ -532,13 +539,6 @@
           "area": "96.35",
           "floor": "2",
           "priceManwon": 98900
-        },
-        {
-          "aptName": "잠실엘스",
-          "dong": "잠실동",
-          "area": "84.88",
-          "floor": "7",
-          "priceManwon": 312500
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930045&pblancNo=2026930045",
