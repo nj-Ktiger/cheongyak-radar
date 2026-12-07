@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:43:24+09:00",
+  "updatedAt": "2026-12-08T07:23:44+09:00",
   "mode": "live",
   "count": 70,
   "errors": [],
@@ -63,32 +63,32 @@
       ],
       "nearbyTrades": [
         {
-          "aptName": "우림",
-          "dong": "안중읍 금곡리",
-          "area": "39.84",
-          "floor": "6",
-          "priceManwon": 6700
+          "aptName": "평택비전에듀포레푸르지오",
+          "dong": "용이동",
+          "area": "84.9274",
+          "floor": "9",
+          "priceManwon": 48200
         },
         {
-          "aptName": "THECLASS1",
-          "dong": "지산동",
-          "area": "48.7",
-          "floor": "6",
-          "priceManwon": 13800
-        },
-        {
-          "aptName": "대옥한미8",
-          "dong": "합정동",
-          "area": "84.15",
-          "floor": "3",
-          "priceManwon": 15500
-        },
-        {
-          "aptName": "서정역꿈의도시두드림주상복합",
-          "dong": "서정동",
-          "area": "19.01",
+          "aptName": "고덕국제신도시르플로랑",
+          "dong": "고덕동",
+          "area": "46.97",
           "floor": "12",
-          "priceManwon": 5600
+          "priceManwon": 37900
+        },
+        {
+          "aptName": "LIG아파트",
+          "dong": "이충동",
+          "area": "84.93",
+          "floor": "12",
+          "priceManwon": 22000
+        },
+        {
+          "aptName": "평택센트럴자이 5단지",
+          "dong": "동삭동",
+          "area": "75.7115",
+          "floor": "23",
+          "priceManwon": 36500
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910297&pblancNo=2026910297",
@@ -164,32 +164,32 @@
       ],
       "nearbyTrades": [
         {
-          "aptName": "한양2",
-          "dong": "동춘동",
-          "area": "68.36",
-          "floor": "5",
-          "priceManwon": 33700
-        },
-        {
-          "aptName": "대동",
+          "aptName": "유천",
           "dong": "연수동",
-          "area": "52.14",
-          "floor": "14",
-          "priceManwon": 28900
+          "area": "84.87",
+          "floor": "1",
+          "priceManwon": 33000
         },
         {
-          "aptName": "베르디움더퍼스트",
+          "aptName": "송도아메리칸타운아이파크",
           "dong": "송도동",
-          "area": "84.9572",
-          "floor": "10",
-          "priceManwon": 77000
+          "area": "84.4661",
+          "floor": "30",
+          "priceManwon": 88000
         },
         {
-          "aptName": "e편한세상송도",
+          "aptName": "송도에듀포레푸르지오",
           "dong": "송도동",
-          "area": "70.3826",
-          "floor": "28",
-          "priceManwon": 55750
+          "area": "72.217",
+          "floor": "33",
+          "priceManwon": 69800
+        },
+        {
+          "aptName": "래미안",
+          "dong": "동춘동",
+          "area": "95.76",
+          "floor": "5",
+          "priceManwon": 40200
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910291&pblancNo=2026910291",
@@ -268,7 +268,36 @@
           "priceManwon": null
         }
       ],
-      "nearbyTrades": [],
+      "nearbyTrades": [
+        {
+          "aptName": "삼익아파트",
+          "dong": "풍덕천동",
+          "area": "59.76",
+          "floor": "14",
+          "priceManwon": 80200
+        },
+        {
+          "aptName": "성복역롯데캐슬골드타운",
+          "dong": "성복동",
+          "area": "84.9126",
+          "floor": "34",
+          "priceManwon": 187000
+        },
+        {
+          "aptName": "대지마을죽전현대홈타운2차",
+          "dong": "죽전동",
+          "area": "79.9171",
+          "floor": "1",
+          "priceManwon": 70000
+        },
+        {
+          "aptName": "새터마을모아미래도",
+          "dong": "죽전동",
+          "area": "59.97",
+          "floor": "11",
+          "priceManwon": 81500
+        }
+      ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910299&pblancNo=2026910299",
       "summary": "무순위 · 공급 19세대"
     },
@@ -357,32 +386,32 @@
       ],
       "nearbyTrades": [
         {
-          "aptName": "오포e편한세상",
-          "dong": "신현동",
-          "area": "160.8298",
-          "floor": "11",
-          "priceManwon": 95000
+          "aptName": "태전효성해링턴플레이스",
+          "dong": "태전동",
+          "area": "84.7473",
+          "floor": "20",
+          "priceManwon": 55300
         },
         {
-          "aptName": "힐스테이트초월역2블록",
+          "aptName": "초월역한라비발디",
           "dong": "초월읍 쌍동리",
-          "area": "84.9436",
-          "floor": "4",
-          "priceManwon": 55330
+          "area": "75.7994",
+          "floor": "14",
+          "priceManwon": 42700
         },
         {
-          "aptName": "힐스테이트초월역2블록",
-          "dong": "초월읍 쌍동리",
-          "area": "84.9893",
-          "floor": "13",
-          "priceManwon": 56470
+          "aptName": "푸르지오",
+          "dong": "경안동",
+          "area": "63.5286",
+          "floor": "2",
+          "priceManwon": 27000
         },
         {
-          "aptName": "e편한세상 광주양벌",
-          "dong": "양벌동",
-          "area": "84.99",
-          "floor": "4",
-          "priceManwon": 44000
+          "aptName": "동보",
+          "dong": "탄벌동",
+          "area": "59.84",
+          "floor": "18",
+          "priceManwon": 28500
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930046&pblancNo=2026930046",
@@ -509,32 +538,32 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "삼환",
+          "dong": "가락동",
+          "area": "84.704",
+          "floor": "6",
+          "priceManwon": 190000
+        },
+        {
+          "aptName": "송파",
+          "dong": "송파동",
+          "area": "114.28",
+          "floor": "3",
+          "priceManwon": 157000
+        },
+        {
+          "aptName": "서경아파트",
+          "dong": "방이동",
+          "area": "64.61",
+          "floor": "1",
+          "priceManwon": 63000
+        },
+        {
           "aptName": "송파파인타운4단지",
           "dong": "장지동",
           "area": "84.95",
           "floor": "7",
           "priceManwon": 185000
-        },
-        {
-          "aptName": "올림픽카운티",
-          "dong": "방이동",
-          "area": "38.7",
-          "floor": "13",
-          "priceManwon": 30500
-        },
-        {
-          "aptName": "잠실엘스",
-          "dong": "잠실동",
-          "area": "84.97",
-          "floor": "20",
-          "priceManwon": 318000
-        },
-        {
-          "aptName": "석촌",
-          "dong": "석촌동",
-          "area": "96.35",
-          "floor": "2",
-          "priceManwon": 98900
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930045&pblancNo=2026930045",
@@ -630,6 +659,13 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "진흥(148-25)",
+          "dong": "부평동",
+          "area": "47.39",
+          "floor": "5",
+          "priceManwon": 13800
+        },
+        {
           "aptName": "삼성캐슬(505-4)",
           "dong": "부평동",
           "area": "49.97",
@@ -649,13 +685,6 @@
           "area": "59.8924",
           "floor": "3",
           "priceManwon": 51800
-        },
-        {
-          "aptName": "e편한세상부평그랑힐스",
-          "dong": "청천동",
-          "area": "67.8698",
-          "floor": "19",
-          "priceManwon": 59500
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910300&pblancNo=2026910300",
@@ -705,6 +734,20 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "해마루아파트",
+          "dong": "수영동",
+          "area": "49.37",
+          "floor": "11",
+          "priceManwon": 22800
+        },
+        {
+          "aptName": "뉴비치",
+          "dong": "남천동",
+          "area": "123.19",
+          "floor": "1",
+          "priceManwon": 104000
+        },
+        {
           "aptName": "센텀비스타동원",
           "dong": "민락동",
           "area": "84.8264",
@@ -717,20 +760,6 @@
           "area": "129.3472",
           "floor": "23",
           "priceManwon": 73000
-        },
-        {
-          "aptName": "삼익비치",
-          "dong": "남천동",
-          "area": "60.83",
-          "floor": "11",
-          "priceManwon": 83000
-        },
-        {
-          "aptName": "성우센텀스카이뷰비",
-          "dong": "광안동",
-          "area": "27.45",
-          "floor": "12",
-          "priceManwon": 13000
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910306&pblancNo=2026910306",
@@ -770,32 +799,32 @@
       ],
       "nearbyTrades": [
         {
-          "aptName": "오포e편한세상",
-          "dong": "신현동",
-          "area": "160.8298",
-          "floor": "11",
-          "priceManwon": 95000
+          "aptName": "태전효성해링턴플레이스",
+          "dong": "태전동",
+          "area": "84.7473",
+          "floor": "20",
+          "priceManwon": 55300
         },
         {
-          "aptName": "힐스테이트초월역2블록",
+          "aptName": "초월역한라비발디",
           "dong": "초월읍 쌍동리",
-          "area": "84.9436",
-          "floor": "4",
-          "priceManwon": 55330
+          "area": "75.7994",
+          "floor": "14",
+          "priceManwon": 42700
         },
         {
-          "aptName": "힐스테이트초월역2블록",
-          "dong": "초월읍 쌍동리",
-          "area": "84.9893",
-          "floor": "13",
-          "priceManwon": 56470
+          "aptName": "푸르지오",
+          "dong": "경안동",
+          "area": "63.5286",
+          "floor": "2",
+          "priceManwon": 27000
         },
         {
-          "aptName": "e편한세상 광주양벌",
-          "dong": "양벌동",
-          "area": "84.99",
-          "floor": "4",
-          "priceManwon": 44000
+          "aptName": "동보",
+          "dong": "탄벌동",
+          "area": "59.84",
+          "floor": "18",
+          "priceManwon": 28500
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910298&pblancNo=2026910298",
@@ -861,6 +890,13 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "까치마을(2단지)(주공)",
+          "dong": "구미동",
+          "area": "49.67",
+          "floor": "12",
+          "priceManwon": 146000
+        },
+        {
           "aptName": "시범삼성",
           "dong": "서현동",
           "area": "192.15",
@@ -875,18 +911,11 @@
           "priceManwon": 159000
         },
         {
-          "aptName": "판교원마을5단지(푸르지오)",
-          "dong": "판교동",
-          "area": "116.04",
-          "floor": "17",
-          "priceManwon": 244000
-        },
-        {
-          "aptName": "봇들마을3단지(주공)",
-          "dong": "삼평동",
-          "area": "59.84",
-          "floor": "5",
-          "priceManwon": 202000
+          "aptName": "시범한신",
+          "dong": "서현동",
+          "area": "84.69",
+          "floor": "10",
+          "priceManwon": 238000
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910305&pblancNo=2026910305",
@@ -939,36 +968,7 @@
           "priceManwon": null
         }
       ],
-      "nearbyTrades": [
-        {
-          "aptName": "시범삼성",
-          "dong": "서현동",
-          "area": "192.15",
-          "floor": "17",
-          "priceManwon": 310000
-        },
-        {
-          "aptName": "산운마을9단지(대방노블랜드)",
-          "dong": "운중동",
-          "area": "59.93",
-          "floor": "3",
-          "priceManwon": 159000
-        },
-        {
-          "aptName": "판교원마을5단지(푸르지오)",
-          "dong": "판교동",
-          "area": "116.04",
-          "floor": "17",
-          "priceManwon": 244000
-        },
-        {
-          "aptName": "봇들마을3단지(주공)",
-          "dong": "삼평동",
-          "area": "59.84",
-          "floor": "5",
-          "priceManwon": 202000
-        }
-      ],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304",
       "summary": "무순위 · 공급 34세대"
     },
@@ -1316,32 +1316,32 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "일우",
+          "dong": "거모동",
+          "area": "42.72",
+          "floor": "2",
+          "priceManwon": 12000
+        },
+        {
+          "aptName": "시흥금강펜테리움오션베이",
+          "dong": "정왕동",
+          "area": "84.9133",
+          "floor": "29",
+          "priceManwon": 47000
+        },
+        {
+          "aptName": "보우",
+          "dong": "거모동",
+          "area": "59.82",
+          "floor": "5",
+          "priceManwon": 15500
+        },
+        {
           "aptName": "한라비발디캠퍼스",
           "dong": "배곧동",
           "area": "71.874",
           "floor": "22",
           "priceManwon": 46900
-        },
-        {
-          "aptName": "동원",
-          "dong": "거모동",
-          "area": "50.2875",
-          "floor": "10",
-          "priceManwon": 12500
-        },
-        {
-          "aptName": "진주",
-          "dong": "은행동",
-          "area": "42.7425",
-          "floor": "1",
-          "priceManwon": 15000
-        },
-        {
-          "aptName": "태광",
-          "dong": "신천동",
-          "area": "43.47",
-          "floor": "1",
-          "priceManwon": 14000
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
@@ -1467,7 +1467,7 @@
       "models": [],
       "nearbyTrades": [],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061225&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "summary": "분양주택 · 공고상태: 공고중"
+      "summary": "분양주택 · 공고상태: 접수마감"
     },
     {
       "id": "reb-2026910308",
@@ -1534,6 +1534,20 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "극동",
+          "dong": "계산동",
+          "area": "52.45",
+          "floor": "3",
+          "priceManwon": 20500
+        },
+        {
+          "aptName": "e편한세상 계양 더프리미어",
+          "dong": "효성동",
+          "area": "59.8883",
+          "floor": "26",
+          "priceManwon": 50000
+        },
+        {
           "aptName": "동보2",
           "dong": "작전동",
           "area": "84.9432",
@@ -1541,25 +1555,11 @@
           "priceManwon": 36000
         },
         {
-          "aptName": "팬더(53)",
-          "dong": "작전동",
-          "area": "57.57",
-          "floor": "4",
-          "priceManwon": 12200
-        },
-        {
-          "aptName": "학마을한진",
-          "dong": "병방동",
-          "area": "59.73",
-          "floor": "4",
-          "priceManwon": 24500
-        },
-        {
-          "aptName": "에덴",
-          "dong": "계산동",
-          "area": "47.03",
-          "floor": "2",
-          "priceManwon": 8798
+          "aptName": "초정마을(쌍용)",
+          "dong": "용종동",
+          "area": "122.04",
+          "floor": "18",
+          "priceManwon": 56800
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
@@ -1599,6 +1599,20 @@
       ],
       "nearbyTrades": [
         {
+          "aptName": "극동",
+          "dong": "계산동",
+          "area": "52.45",
+          "floor": "3",
+          "priceManwon": 20500
+        },
+        {
+          "aptName": "e편한세상 계양 더프리미어",
+          "dong": "효성동",
+          "area": "59.8883",
+          "floor": "26",
+          "priceManwon": 50000
+        },
+        {
           "aptName": "동보2",
           "dong": "작전동",
           "area": "84.9432",
@@ -1606,25 +1620,11 @@
           "priceManwon": 36000
         },
         {
-          "aptName": "팬더(53)",
-          "dong": "작전동",
-          "area": "57.57",
-          "floor": "4",
-          "priceManwon": 12200
-        },
-        {
-          "aptName": "학마을한진",
-          "dong": "병방동",
-          "area": "59.73",
-          "floor": "4",
-          "priceManwon": 24500
-        },
-        {
-          "aptName": "에덴",
-          "dong": "계산동",
-          "area": "47.03",
-          "floor": "2",
-          "priceManwon": 8798
+          "aptName": "초정마을(쌍용)",
+          "dong": "용종동",
+          "area": "122.04",
+          "floor": "18",
+          "priceManwon": 56800
         }
       ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
@@ -1679,31 +1679,6 @@
       "nearbyTrades": [],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002919&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
       "summary": "임대상가(추첨) · 공고상태: 접수중"
-    },
-    {
-      "id": "lh-2015122300021153",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "임대상가(추첨)",
-      "title": "수서역세권 A1BL 희망상가 입점자 모집공고(공공지원형)",
-      "region": "서울",
-      "location": "서울특별시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-01",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-15",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021153&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "summary": "임대상가(추첨) · 공고상태: 공고중"
     },
     {
       "id": "lh-LN-0002915",
@@ -2406,31 +2381,6 @@
       "summary": "공공임대 · 공고상태: 공고중"
     },
     {
-      "id": "lh-BN-0008205",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "의정부우정 점포겸용 단독주택용지 재공급공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-01",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-23",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008205&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 공고중"
-    },
-    {
       "id": "lh-2015122300021116",
       "source": "LH",
       "category": "LH 임대",
@@ -2506,6 +2456,31 @@
       "summary": "행복주택 · 공고상태: 공고중"
     },
     {
+      "id": "lh-BN-0008213",
+      "source": "LH",
+      "category": "기타",
+      "subCategory": "토지",
+      "title": "행정중심복합도시 6-3생활권 블록형단독주택용지 공급공고",
+      "region": "세종",
+      "location": "세종특별자치시",
+      "builder": "한국토지주택공사(LH)",
+      "announceDate": "2026-12-07",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-24",
+      "winnerDate": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "moveInYm": null,
+      "units": null,
+      "totalHouseholds": null,
+      "representativePriceManwon": null,
+      "supplyPrice": null,
+      "models": [],
+      "nearbyTrades": [],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008213&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "summary": "토지 · 공고상태: 공고중"
+    },
+    {
       "id": "lh-BN-0008216",
       "source": "LH",
       "category": "기타",
@@ -2554,6 +2529,31 @@
       "nearbyTrades": [],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0001358&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=23&mi=1069",
       "summary": "분양ㆍ(구)임대상가(입찰) · 공고상태: 상담요청"
+    },
+    {
+      "id": "lh-BN-0008225",
+      "source": "LH",
+      "category": "기타",
+      "subCategory": "토지",
+      "title": "빛그린 국가산업단지 보유토지(관리구역) 수의계약 공급 공고(18개월 거치 5년 무이자)",
+      "region": "광주",
+      "location": "전남광주통합특별시",
+      "builder": "한국토지주택공사(LH)",
+      "announceDate": "2026-12-07",
+      "startDate": "2026-12-07",
+      "endDate": "2027-06-30",
+      "winnerDate": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "moveInYm": null,
+      "units": null,
+      "totalHouseholds": null,
+      "representativePriceManwon": null,
+      "supplyPrice": null,
+      "models": [],
+      "nearbyTrades": [],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008225&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+      "summary": "토지 · 공고상태: 상담요청"
     },
     {
       "id": "lh-2015122300021169",
