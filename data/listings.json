@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:18:44+09:00",
+  "updatedAt": "2026-12-13T20:11:42+09:00",
   "mode": "live",
   "count": 70,
   "errors": [],
@@ -788,7 +788,36 @@
           "priceManwon": null
         }
       ],
-      "nearbyTrades": [],
+      "nearbyTrades": [
+        {
+          "aptName": "광교아이파크",
+          "dong": "원천동",
+          "area": "90.952",
+          "floor": "44",
+          "priceManwon": 168000
+        },
+        {
+          "aptName": "대우월드마크",
+          "dong": "영통동",
+          "area": "127.9754",
+          "floor": "17",
+          "priceManwon": 70000
+        },
+        {
+          "aptName": "임광",
+          "dong": "매탄동",
+          "area": "84.95",
+          "floor": "12",
+          "priceManwon": 59800
+        },
+        {
+          "aptName": "동남",
+          "dong": "매탄동",
+          "area": "49.68",
+          "floor": "11",
+          "priceManwon": 28000
+        }
+      ],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910302&pblancNo=2026910302",
       "summary": "무순위 · 공급 2세대"
     },
@@ -2242,31 +2271,6 @@
       "summary": "매입임대 · 공고상태: 공고중"
     },
     {
-      "id": "lh-2015122300021154",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-10",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-23",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
       "id": "lh-2015122300021150",
       "source": "LH",
       "category": "LH 임대",
@@ -2289,6 +2293,31 @@
       "models": [],
       "nearbyTrades": [],
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "summary": "매입임대 · 공고상태: 공고중"
+    },
+    {
+      "id": "lh-2015122300021154",
+      "source": "LH",
+      "category": "LH 임대",
+      "subCategory": "매입임대",
+      "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+      "region": "경기",
+      "location": "경기도",
+      "builder": "한국토지주택공사(LH)",
+      "announceDate": "2026-12-10",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-23",
+      "winnerDate": null,
+      "contractStart": null,
+      "contractEnd": null,
+      "moveInYm": null,
+      "units": null,
+      "totalHouseholds": null,
+      "representativePriceManwon": null,
+      "supplyPrice": null,
+      "models": [],
+      "nearbyTrades": [],
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "summary": "매입임대 · 공고상태: 공고중"
     },
     {
