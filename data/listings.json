@@ -1,34 +1,11 @@
 {
-  "updatedAt": "2026-12-20T12:12:34+09:00",
+  "updatedAt": "2026-12-20T23:59:52+09:00",
   "mode": "live",
-  "count": 70,
-  "errors": [],
+  "count": 30,
+  "errors": [
+    "LH API 호출 실패: <urlopen error timed out>"
+  ],
   "listings": [
-    {
-      "id": "lh-2015122300021230",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "공공임대",
-      "title": "[정정공고]의정부송산3단지 공임50년 예비입주자 표준모집공고문 (당첨자발표일 수정)",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2026-09-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
-      "summary": "공공임대 · 공고상태: 접수마감"
-    },
     {
       "id": "reb-2026930046",
       "source": "청약홈",
@@ -49,48 +26,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.8670A",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "059.7670C",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "대주파크빌1차A블럭",
-          "dong": "양벌동",
-          "area": "84.99",
-          "floor": "11",
-          "priceManwon": 26000
-        },
-        {
-          "aptName": "현대모닝사이드2",
-          "dong": "신현동",
-          "area": "84.778",
-          "floor": "13",
-          "priceManwon": 48000
-        },
-        {
-          "aptName": "힐스테이트삼동역",
-          "dong": "삼동",
-          "area": "75.617",
-          "floor": "17",
-          "priceManwon": 73500
-        },
-        {
-          "aptName": "태전7지구C-13BL태전파크자이",
-          "dong": "태전동",
-          "area": "59.9967",
-          "floor": "1",
-          "priceManwon": 51000
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930046&pblancNo=2026930046",
       "summary": "불법행위 재공급 · 공급 2세대"
     },
@@ -114,13 +51,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "097.9655P",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910307&pblancNo=2026910307",
       "summary": "무순위 · 공급 1세대"
@@ -145,73 +76,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "050.2600A",
-          "units": 92,
-          "priceManwon": null
-        },
-        {
-          "type": "050.2600B",
-          "units": 28,
-          "priceManwon": null
-        },
-        {
-          "type": "059.9900B",
-          "units": 230,
-          "priceManwon": null
-        },
-        {
-          "type": "075.5600A",
-          "units": 96,
-          "priceManwon": null
-        },
-        {
-          "type": "075.6200B",
-          "units": 47,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9200A",
-          "units": 16,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9800B",
-          "units": 41,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "부평역해링턴플레이스",
-          "dong": "부평동",
-          "area": "84.938",
-          "floor": "9",
-          "priceManwon": 73500
-        },
-        {
-          "aptName": "대동2",
-          "dong": "갈산동",
-          "area": "45",
-          "floor": "16",
-          "priceManwon": 22900
-        },
-        {
-          "aptName": "우성1차2차(294-35)",
-          "dong": "산곡동",
-          "area": "41.02",
-          "floor": "11",
-          "priceManwon": 18500
-        },
-        {
-          "aptName": "현대2차",
-          "dong": "산곡동",
-          "area": "59.9",
-          "floor": "5",
-          "priceManwon": 27900
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910300&pblancNo=2026910300",
       "summary": "무순위 · 공급 550세대"
     },
@@ -235,28 +101,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.9823 ",
-          "units": 13,
-          "priceManwon": null
-        },
-        {
-          "type": "059.9782C",
-          "units": 5,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9620A",
-          "units": 17,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9413B",
-          "units": 4,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910306&pblancNo=2026910306",
       "summary": "무순위 · 공급 39세대"
@@ -281,75 +126,10 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9680A",
-          "units": 3,
-          "priceManwon": null
-        },
-        {
-          "type": "089.5130A",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "대주파크빌1차A블럭",
-          "dong": "양벌동",
-          "area": "84.99",
-          "floor": "11",
-          "priceManwon": 26000
-        },
-        {
-          "aptName": "현대모닝사이드2",
-          "dong": "신현동",
-          "area": "84.778",
-          "floor": "13",
-          "priceManwon": 48000
-        },
-        {
-          "aptName": "힐스테이트삼동역",
-          "dong": "삼동",
-          "area": "75.617",
-          "floor": "17",
-          "priceManwon": 73500
-        },
-        {
-          "aptName": "태전7지구C-13BL태전파크자이",
-          "dong": "태전동",
-          "area": "59.9967",
-          "floor": "1",
-          "priceManwon": 51000
-        }
-      ],
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910298&pblancNo=2026910298",
-      "summary": "무순위 · 공급 4세대"
-    },
-    {
-      "id": "lh-BN-0008268",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "[2차 정정공고] 남양주양정역세권 도시개발사업 기업이전용지 공급공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-16",
-      "startDate": "2026-12-16",
-      "endDate": "2026-11-26",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
       "models": [],
       "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008268&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 접수마감"
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910298&pblancNo=2026910298",
+      "summary": "무순위 · 공급 4세대"
     },
     {
       "id": "reb-2026930048",
@@ -371,13 +151,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9676A",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930048&pblancNo=2026930048",
       "summary": "불법행위 재공급 · 공급 1세대"
@@ -402,43 +176,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "128.8329C",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "목련마을(한신)",
-          "dong": "야탑동",
-          "area": "78.9",
-          "floor": "5",
-          "priceManwon": 124000
-        },
-        {
-          "aptName": "이매촌(삼환)",
-          "dong": "이매동",
-          "area": "132.37",
-          "floor": "6",
-          "priceManwon": 230000
-        },
-        {
-          "aptName": "장미마을(동부)",
-          "dong": "야탑동",
-          "area": "59.76",
-          "floor": "16",
-          "priceManwon": 100200
-        },
-        {
-          "aptName": "탑마을(대우)",
-          "dong": "야탑동",
-          "area": "134.31",
-          "floor": "15",
-          "priceManwon": 176320
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910305&pblancNo=2026910305",
       "summary": "무순위 · 공급 1세대"
     },
@@ -462,63 +201,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "074.0000A",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "074.4400D",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "084.0000A",
-          "units": 18,
-          "priceManwon": null
-        },
-        {
-          "type": "084.0000C",
-          "units": 2,
-          "priceManwon": null
-        },
-        {
-          "type": "084.6400G",
-          "units": 12,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "목련마을(한신)",
-          "dong": "야탑동",
-          "area": "78.9",
-          "floor": "5",
-          "priceManwon": 124000
-        },
-        {
-          "aptName": "이매촌(삼환)",
-          "dong": "이매동",
-          "area": "132.37",
-          "floor": "6",
-          "priceManwon": 230000
-        },
-        {
-          "aptName": "장미마을(동부)",
-          "dong": "야탑동",
-          "area": "59.76",
-          "floor": "16",
-          "priceManwon": 100200
-        },
-        {
-          "aptName": "탑마을(대우)",
-          "dong": "야탑동",
-          "area": "134.31",
-          "floor": "15",
-          "priceManwon": 176320
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304",
       "summary": "무순위 · 공급 34세대"
     },
@@ -542,18 +226,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9676A",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9264B",
-          "units": 3,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910303&pblancNo=2026910303",
       "summary": "무순위 · 공급 4세대"
@@ -578,23 +251,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.8856A",
-          "units": 2,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9465B",
-          "units": 3,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9213C",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910289&pblancNo=2026910289",
       "summary": "무순위 · 공급 6세대"
@@ -619,28 +276,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.9960B",
-          "units": 24,
-          "priceManwon": null
-        },
-        {
-          "type": "075.7230A",
-          "units": 41,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9568A",
-          "units": 254,
-          "priceManwon": null
-        },
-        {
-          "type": "112.8127 ",
-          "units": 76,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910294&pblancNo=2026910294",
       "summary": "무순위 · 공급 395세대"
@@ -665,18 +301,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "066.8113 ",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "068.9883 ",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910302&pblancNo=2026910302",
       "summary": "무순위 · 공급 2세대"
@@ -701,18 +326,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9800A",
-          "units": 2,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9900C",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910301&pblancNo=2026910301",
       "summary": "무순위 · 공급 3세대"
@@ -737,13 +351,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "071.8178 ",
-          "units": 2,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910311&pblancNo=2026910311",
       "summary": "무순위 · 공급 2세대"
@@ -768,43 +376,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.9314B",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "안암골벽산",
-          "dong": "제기동",
-          "area": "84.98",
-          "floor": "8",
-          "priceManwon": 108500
-        },
-        {
-          "aptName": "래미안이문2차",
-          "dong": "이문동",
-          "area": "84.61",
-          "floor": "20",
-          "priceManwon": 127000
-        },
-        {
-          "aptName": "보광타워",
-          "dong": "답십리동",
-          "area": "14.69",
-          "floor": "14",
-          "priceManwon": 13400
-        },
-        {
-          "aptName": "한신",
-          "dong": "청량리동",
-          "area": "59.97",
-          "floor": "7",
-          "priceManwon": 97000
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
       "summary": "불법행위 재공급 · 공급 1세대"
     },
@@ -828,43 +401,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9903C",
-          "units": null,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "시흥장현예다음아르테",
-          "dong": "장곡동",
-          "area": "84.3832",
-          "floor": "12",
-          "priceManwon": 75600
-        },
-        {
-          "aptName": "에이스",
-          "dong": "도창동",
-          "area": "59.34",
-          "floor": "2",
-          "priceManwon": 24100
-        },
-        {
-          "aptName": "영남1",
-          "dong": "정왕동",
-          "area": "59.908",
-          "floor": "1",
-          "priceManwon": 20500
-        },
-        {
-          "aptName": "미주",
-          "dong": "정왕동",
-          "area": "59.91",
-          "floor": "6",
-          "priceManwon": 22300
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
       "summary": "불법행위 재공급 · 공급 1세대"
     },
@@ -888,33 +426,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9916A",
-          "units": 289,
-          "priceManwon": null
-        },
-        {
-          "type": "099.9965A",
-          "units": 76,
-          "priceManwon": null
-        },
-        {
-          "type": "148.9945E",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "158.9937D",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "162.9999C",
-          "units": 4,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
       "summary": "무순위 · 공급 371세대"
@@ -939,28 +451,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9970C",
-          "units": 110,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9998F",
-          "units": 68,
-          "priceManwon": null
-        },
-        {
-          "type": "184.9968B",
-          "units": 2,
-          "priceManwon": null
-        },
-        {
-          "type": "188.9949A",
-          "units": 2,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
       "summary": "무순위 · 공급 182세대"
@@ -985,13 +476,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.4447D",
-          "units": 37,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
       "summary": "무순위 · 공급 37세대"
@@ -1016,18 +501,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.3473A",
-          "units": 170,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9714E",
-          "units": 20,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
       "summary": "무순위 · 공급 190세대"
@@ -1052,48 +526,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.3473A",
-          "units": 157,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9714E",
-          "units": 19,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "도두리마을동보",
-          "dong": "작전동",
-          "area": "59.88",
-          "floor": "11",
-          "priceManwon": 28800
-        },
-        {
-          "aptName": "계양하늘채파크포레",
-          "dong": "방축동",
-          "area": "59.9931",
-          "floor": "10",
-          "priceManwon": 46000
-        },
-        {
-          "aptName": "동남(975-8)",
-          "dong": "계산동",
-          "area": "48.87",
-          "floor": "4",
-          "priceManwon": 15500
-        },
-        {
-          "aptName": "윤성",
-          "dong": "임학동",
-          "area": "40.83",
-          "floor": "3",
-          "priceManwon": 11000
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
       "summary": "무순위 · 공급 176세대"
     },
@@ -1117,33 +551,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9443A",
-          "units": 102,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9210B",
-          "units": 33,
-          "priceManwon": null
-        },
-        {
-          "type": "084.8592C",
-          "units": 59,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9540D",
-          "units": 77,
-          "priceManwon": null
-        },
-        {
-          "type": "103.8518A",
-          "units": 53,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
       "summary": "무순위 · 공급 324세대"
@@ -1168,43 +576,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "111.5911A",
-          "units": 5,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "더샵지제역센트럴파크2BL",
-          "dong": "동삭동",
-          "area": "74.9744",
-          "floor": "4",
-          "priceManwon": 45000
-        },
-        {
-          "aptName": "우림필유",
-          "dong": "칠괴동",
-          "area": "84.98",
-          "floor": "7",
-          "priceManwon": 22000
-        },
-        {
-          "aptName": "건영캐스빌",
-          "dong": "안중읍 현화리",
-          "area": "84.95",
-          "floor": "15",
-          "priceManwon": 18500
-        },
-        {
-          "aptName": "평택군문1단지주공",
-          "dong": "군문동",
-          "area": "38.91",
-          "floor": "12",
-          "priceManwon": 12700
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
       "summary": "무순위 · 공급 5세대"
     },
@@ -1228,58 +601,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.9670A",
-          "units": 1,
-          "priceManwon": null
-        },
-        {
-          "type": "074.9857 ",
-          "units": 6,
-          "priceManwon": null
-        },
-        {
-          "type": "079.9780 ",
-          "units": 9,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9932 ",
-          "units": 5,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "벽산블루밍",
-          "dong": "상현동",
-          "area": "59.955",
-          "floor": "17",
-          "priceManwon": 96000
-        },
-        {
-          "aptName": "현대",
-          "dong": "풍덕천동",
-          "area": "60.03",
-          "floor": "14",
-          "priceManwon": 100000
-        },
-        {
-          "aptName": "광교상현솔하임",
-          "dong": "상현동",
-          "area": "25.829",
-          "floor": "10",
-          "priceManwon": 23400
-        },
-        {
-          "aptName": "성복역롯데캐슬클라시엘",
-          "dong": "성복동",
-          "area": "84.95",
-          "floor": "2",
-          "priceManwon": 149000
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
       "summary": "무순위 · 공급 21세대"
     },
@@ -1303,23 +626,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.9960A",
-          "units": 27,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9888A",
-          "units": 64,
-          "priceManwon": null
-        },
-        {
-          "type": "084.9928E",
-          "units": 28,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
       "summary": "무순위 · 공급 119세대"
@@ -1344,13 +651,7 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.6263 ",
-          "units": 10,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
       "summary": "무순위 · 공급 10세대"
@@ -1375,48 +676,8 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.5396A",
-          "units": 12,
-          "priceManwon": null
-        },
-        {
-          "type": "084.8949B",
-          "units": 6,
-          "priceManwon": null
-        }
-      ],
-      "nearbyTrades": [
-        {
-          "aptName": "항동중흥에스클래스베르데카운티",
-          "dong": "항동",
-          "area": "84.9416",
-          "floor": "7",
-          "priceManwon": 93000
-        },
-        {
-          "aptName": "동보수목원",
-          "dong": "항동",
-          "area": "59.82",
-          "floor": "3",
-          "priceManwon": 35000
-        },
-        {
-          "aptName": "비젼",
-          "dong": "개봉동",
-          "area": "69.09",
-          "floor": "4",
-          "priceManwon": 31800
-        },
-        {
-          "aptName": "개봉푸르지오",
-          "dong": "개봉동",
-          "area": "59.86",
-          "floor": "17",
-          "priceManwon": 97000
-        }
-      ],
+      "models": [],
+      "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
       "summary": "무순위 · 공급 18세대"
     },
@@ -1440,66 +701,10 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "059.9883A",
-          "units": 72,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
       "summary": "무순위 · 공급 72세대"
-    },
-    {
-      "id": "lh-BN-0008264",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "[정정공고] [토지리턴제] 남양주진접2 공공주택지구 의료시설용지 공급공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-17",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008264&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 접수마감"
-    },
-    {
-      "id": "lh-LN-0002922",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "임대상가(추첨)",
-      "title": "평택안중2 단지내 어린이집 임차운영자 선정공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-21",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002922&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "summary": "임대상가(추첨) · 공고상태: 공고중"
     },
     {
       "id": "reb-2026910324",
@@ -1521,66 +726,10 @@
       "totalHouseholds": null,
       "representativePriceManwon": null,
       "supplyPrice": null,
-      "models": [
-        {
-          "type": "084.9557B",
-          "units": 1,
-          "priceManwon": null
-        }
-      ],
+      "models": [],
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
       "summary": "무순위 · 공급 1세대"
-    },
-    {
-      "id": "lh-BN-0008245",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "[정정공고] 의정부우정 점포겸용 단독주택용지 재공급공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-16",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-23",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008245&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021224",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "장기전세",
-      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-16",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-23",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
-      "summary": "장기전세 · 공고상태: 공고중"
     },
     {
       "id": "reb-2026910323",
@@ -1622,856 +771,6 @@
       "nearbyTrades": [],
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
       "summary": "무순위 · 공급 7세대"
-    },
-    {
-      "id": "lh-2015122300021213",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
-      "region": "기타",
-      "location": "전국",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-28",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021222",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "임대상가(입찰)",
-      "title": "청주지북A4 LH희망상가 입점자 모집 재공고(일반형)",
-      "region": "기타",
-      "location": "충청북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-29",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021222&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=43&mi=1069",
-      "summary": "임대상가(입찰) · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021220",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택(신혼희망)",
-      "title": "양산시 사송A1 및 사송A2 예비입주자 모집공고(2026.12.15.공고)",
-      "region": "기타",
-      "location": "경상남도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-29",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021220&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "summary": "행복주택(신혼희망) · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021219",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "양산시 행복주택 입주자격완화 예비입주자 모집공고(2026.12.15.공고)",
-      "region": "기타",
-      "location": "경상남도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-29",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021219&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021200",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택(신혼희망)",
-      "title": "광주선운2 신혼희망타운 A-1블록 행복주택(주거약자용) 입주자격완화 예비입주자 모집",
-      "region": "광주",
-      "location": "전남광주통합특별시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-29",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021200&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "summary": "행복주택(신혼희망) · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021199",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "광주하남·우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
-      "region": "광주",
-      "location": "전남광주통합특별시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-29",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-BN-0001359",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "분양ㆍ(구)임대상가(입찰)",
-      "title": "고양장항 A2, 파주운정3 A22, A23블록 단지 내 상가 재분양 공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-29",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0001359&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=23&mi=1069",
-      "summary": "분양ㆍ(구)임대상가(입찰) · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021211",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "장성삼계 행복주택 예비입주자 모집(2026.12.15)",
-      "region": "광주",
-      "location": "전남광주통합특별시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021211&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021210",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
-      "region": "광주",
-      "location": "전남광주통합특별시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021210&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021212",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
-      "region": "기타",
-      "location": "충청북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021204",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고(261215)",
-      "region": "기타",
-      "location": "충청북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021204&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021202",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)",
-      "region": "기타",
-      "location": "충청북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021202&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021185",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "원주태장8 행복주택 예비입주자 모집",
-      "region": "강원",
-      "location": "강원특별자치도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021185&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021178",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택(신혼희망)",
-      "title": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-16",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "summary": "행복주택(신혼희망) · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021221",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
-      "region": "기타",
-      "location": "경상남도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021218",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅱ(전세형) 예비입주자 모집공고",
-      "region": "기타",
-      "location": "경상남도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021218&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021217",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
-      "region": "기타",
-      "location": "경상남도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021216",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "매입임대",
-      "title": "[경남지역본부] 기숙사형 청년주택(여성전용) 예비입주자 모집공고",
-      "region": "기타",
-      "location": "경상남도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021216&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "summary": "매입임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021228",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "양산사송 A-8BL 행복주택 입주자격완화 입주자 추가모집",
-      "region": "기타",
-      "location": "경상남도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021228&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-0000061235",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "분양주택",
-      "title": "수원당수 B-3블록 공공분양주택 입주자모집공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "summary": "분양주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021229",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "국민임대",
-      "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
-      "region": "기타",
-      "location": "충청북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-      "summary": "국민임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-BN-0008266",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "[정정공고] 울산송정 미매각토지 선착순 수의계약 공급 공고[중개알선대상토지포함]",
-      "region": "울산",
-      "location": "울산광역시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-31",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008266&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 상담요청"
-    },
-    {
-      "id": "lh-BN-0008273",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "[정정공고] [토지리턴제 및 거치식할부 중복 적용] 하남미사지구 자족시설용지(2필지) 선착순 수의계약 공급 공고",
-      "region": "기타",
-      "location": "전국",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-31",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008273&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 상담요청"
-    },
-    {
-      "id": "lh-2015122300021205",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "경북서부권 구미시, 김천시, 의성군 행복주택 예비입주자 모집",
-      "region": "기타",
-      "location": "경상북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2027-01-08",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021215",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "행복주택",
-      "title": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
-      "region": "기타",
-      "location": "경상북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-16",
-      "startDate": "2026-12-16",
-      "endDate": "2027-01-08",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "summary": "행복주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021223",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "임대상가(추첨)",
-      "title": "청주지북A4 LH희망상가 입점자 모집 재공고(공공지원형)",
-      "region": "기타",
-      "location": "충청북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2027-01-18",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021223&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-      "summary": "임대상가(추첨) · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-2015122300021170",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "영구임대",
-      "title": "정읍수성1 영구임대주택 모집공고",
-      "region": "전북",
-      "location": "전북특별자치도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2027-01-22",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021170&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-      "summary": "영구임대 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-BN-0008247",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "화성어천지구 이주자택지(점포겸용) 공급 공고",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2027-01-27",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008247&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-BN-0008174",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "경산대임 업무시설(업무3-1~4), 체육시설용지(체육1) 수의계약 공급 공고",
-      "region": "기타",
-      "location": "경상북도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-18",
-      "startDate": "2026-12-18",
-      "endDate": "2027-01-29",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008174&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 상담요청"
-    },
-    {
-      "id": "lh-BN-0008265",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "[알선장려금 시행] 성남금토 주차장, 점포겸용 단독주택 선착순 수의계약 공고[중개알선대상토지포함]",
-      "region": "경기",
-      "location": "경기도",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-16",
-      "startDate": "2026-12-16",
-      "endDate": "2027-03-31",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008265&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 상담요청"
-    },
-    {
-      "id": "lh-BN-0001360",
-      "source": "LH",
-      "category": "LH 임대",
-      "subCategory": "분양ㆍ(구)임대상가(입찰)",
-      "title": "고양지축 A2, 고양장항 A5, 파주운정3 A17, A26블록 단지내상가 수의계약 공고",
-      "region": "기타",
-      "location": "전국",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2027-06-17",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0001360&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=23&mi=1069",
-      "summary": "분양ㆍ(구)임대상가(입찰) · 공고상태: 상담요청"
-    },
-    {
-      "id": "lh-BN-0008262",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "[토지리턴제] 빛그린 국가산업단지 2-2단계 물류시설용지 수의계약 공급 공고",
-      "region": "광주",
-      "location": "전남광주통합특별시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2027-06-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008262&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 상담요청"
-    },
-    {
-      "id": "lh-0000061234",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "분양주택",
-      "title": "[정정공고]대전대동2 1BL 공공분양 추가 입주자모집공고[선착순 동호지정/계약금 정액제(천만원)]",
-      "region": "대전",
-      "location": "대전광역시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-15",
-      "startDate": "2026-12-15",
-      "endDate": "2027-11-30",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061234&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "summary": "분양주택 · 공고상태: 공고중"
-    },
-    {
-      "id": "lh-BN-0008267",
-      "source": "LH",
-      "category": "기타",
-      "subCategory": "토지",
-      "title": "울산우정지구 잔지 선착순 수의계약 공고",
-      "region": "울산",
-      "location": "울산광역시",
-      "builder": "한국토지주택공사(LH)",
-      "announceDate": "2026-12-17",
-      "startDate": "2026-12-17",
-      "endDate": "2027-12-16",
-      "winnerDate": null,
-      "contractStart": null,
-      "contractEnd": null,
-      "moveInYm": null,
-      "units": null,
-      "totalHouseholds": null,
-      "representativePriceManwon": null,
-      "supplyPrice": null,
-      "models": [],
-      "nearbyTrades": [],
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008267&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-      "summary": "토지 · 공고상태: 상담요청"
     }
   ]
 }
